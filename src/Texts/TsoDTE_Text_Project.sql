@@ -14,11 +14,11 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
     ('zh_Hans_CN', 'LOC_NOTIFICATION_TSOD_DESANCTIFICATION_SUMMARY', '去神圣化完成'),
 
     -- en_US
-    ('en_US', 'LOC_PROJECT_TSOD_DESANCTIFICATION_NAME', 'Desanctification'),
-    ('en_US', 'LOC_PROJECT_TSOD_DESANCTIFICATION_SHORT_NAME', 'Desanctification'),
+    ('en_US', 'LOC_PROJECT_TSOD_DESANCTIFICATION_NAME', 'De-sanctification'),
+    ('en_US', 'LOC_PROJECT_TSOD_DESANCTIFICATION_SHORT_NAME', 'De-sanctification'),
     ('en_US', 'LOC_PROJECT_TSOD_DESANCTIFICATION_DESCRIPTION',
      'On completion: converts half of the current [ICON_Faith] Faith into an equal amount of [ICON_Science] Science toward the current research.[NEWLINE]Grants 25 [ICON_Favor] Diplomatic Favor.'),
 
     ('en_US', 'LOC_NOTIFICATION_TSOD_DESANCTIFICATION_MESSAGE',
-     'Desanctification complete: half of the Faith was converted into Science, and 25 Diplomatic Favor was granted.'),
-    ('en_US', 'LOC_NOTIFICATION_TSOD_DESANCTIFICATION_SUMMARY', 'Desanctification Complete');
+     'De-sanctification complete: half of the Faith was converted into Science, and 25 Diplomatic Favor was granted.'),
+    ('en_US', 'LOC_NOTIFICATION_TSOD_DESANCTIFICATION_SUMMARY', 'De-sanctification Complete');

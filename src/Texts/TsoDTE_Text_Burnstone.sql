@@ -5,7 +5,7 @@ INSERT
 OR REPLACE INTO LocalizedText (Language, Tag, Text)
 VALUES
     ('zh_Hans_CN', 'LOC_BUILDING_TSOD_BURNSTONE_WORKS_NAME', '燃石酸化工厂'),
-    ('en_US', 'LOC_BUILDING_TSOD_BURNSTONE_WORKS_NAME', 'Burnstone Acidification Works'),
+    ('en_US', 'LOC_BUILDING_TSOD_BURNSTONE_WORKS_NAME', 'Pyrostone Acid Plant'),
     (
         'zh_Hans_CN',
         'LOC_BUILDING_TSOD_BURNSTONE_WORKS_DESCRIPTION',
@@ -25,5 +25,5 @@ VALUES
     (
         'en_US',
         'LOC_TRAIT_CIVILIZATION_BUILDING_TSOD_BURNSTONE_WORKS_NAME',
-        'Typhonian unique building: Burnstone Acidification Works'
+        'Typhonian unique building: Pyrostone Acid Plant'
     );

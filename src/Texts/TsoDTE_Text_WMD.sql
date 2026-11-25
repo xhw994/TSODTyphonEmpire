@@ -24,18 +24,18 @@ VALUES
     ('zh_Hans_CN', 'LOC_TSOD_ANNIHILATION_SCAR_EXHAUSTED', '魔力枯竭'),
 
     -- en_US
-    ('en_US', 'LOC_WMD_TSOD_ANNIHILATION_SCAR_NAME', 'Annihilation Scar'),
+    ('en_US', 'LOC_WMD_TSOD_ANNIHILATION_SCAR_NAME', 'Annihilation Seed'),
 
-    ('en_US', 'LOC_ABILITY_TSOD_ANNIHILATION_SCAR_NAME', 'Annihilation Scar'),
-    ('en_US', 'LOC_ABILITY_TSOD_ANNIHILATION_SCAR_DESCRIPTION', 'Annihilation Scar'),
+    ('en_US', 'LOC_ABILITY_TSOD_ANNIHILATION_SCAR_NAME', 'Annihilation Seed'),
+    ('en_US', 'LOC_ABILITY_TSOD_ANNIHILATION_SCAR_DESCRIPTION', 'Annihilation Seed'),
     ('en_US', 'LOC_ABILITY_TSOD_ARMY_REGENERATION_NAME', 'Battlefield Regeneration'),
     ('en_US', 'LOC_ABILITY_TSOD_ARMY_REGENERATION_DESCRIPTION', 'Battlefield Regeneration'),
 
-    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_READY_MESSAGE', 'A Battle Mage army can now cast Annihilation Scar.'),
-    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_READY_SUMMARY', 'Annihilation Scar Ready'),
-    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_SACRIFICE_MESSAGE', 'A Battle Mage army cast Annihilation Scar; its mana was exhausted and every unit in it died.'),
-    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_SACRIFICE_SUMMARY', 'Annihilation Scar Cast'),
-    ('en_US', 'LOC_NOTIFICATION_TSOD_ARMY_REGENERATION_MESSAGE', 'A Battle Mage corps gained Battlefield Regeneration and now heals every turn.'),
+    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_READY_MESSAGE', 'A Combat Mage army can now cast Annihilation Seed.'),
+    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_READY_SUMMARY', 'Annihilation Seed Ready'),
+    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_SACRIFICE_MESSAGE', 'A Combat Mage army cast Annihilation Seed; its mana was exhausted and every unit in it died.'),
+    ('en_US', 'LOC_NOTIFICATION_TSOD_ANNIHILATION_SACRIFICE_SUMMARY', 'Annihilation Seed Cast'),
+    ('en_US', 'LOC_NOTIFICATION_TSOD_ARMY_REGENERATION_MESSAGE', 'A Combat Mage corps gained Battlefield Regeneration and now heals every turn.'),
     ('en_US', 'LOC_NOTIFICATION_TSOD_ARMY_REGENERATION_SUMMARY', 'Battlefield Regeneration'),
 
     ('en_US', 'LOC_TSOD_ANNIHILATION_SCAR_EXHAUSTED', 'Mana Exhausted');

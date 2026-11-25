@@ -14,7 +14,7 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
      '所有文明都可以谴责所选宗教的单位，每次谴责获得 25 点 [ICON_Favor] 外交支持。'),
 
     -- en_US
-    ('en_US', 'LOC_WC_RES_TSOD_THEOCRATIC_COUNCIL_NAME', 'Theocratic Council'),
+    ('en_US', 'LOC_WC_RES_TSOD_THEOCRATIC_COUNCIL_NAME', 'Authority Council'),
 
     ('en_US', 'LOC_WORLD_CONGRESS_TSOD_DESANCTIFY_RELIGION_DESC',
      '-10 Strength (Combat and Religious) for all units of the chosen [ICON_Religion] Religion.'),

@@ -28,11 +28,11 @@ VALUES
     ('zh_Hans_CN', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_PREVIEW', '+{1_Amount} 军团级法术'),
 
     -- en_US
-    ('en_US', 'LOC_UNIT_TSOD_BATTLE_MAGE_NAME', 'Battle Mage'),
+    ('en_US', 'LOC_UNIT_TSOD_BATTLE_MAGE_NAME', 'Combat Mage'),
     (
         'en_US',
         'LOC_UNIT_TSOD_BATTLE_MAGE_DESCRIPTION',
-        'Typhonian unique Medieval era ranged unit that replaces the Crossbowman. Its [ICON_Strength] Combat Strength grows as Ballistics and Advanced Ballistics are researched. +5 [ICON_Ranged] Ranged Strength when adjacent to at least one other Battle Mage (does not stack). Corps and armies heal every turn. An army can cast Annihilation Scar once; the whole army dies after casting.'
+        'Typhonian unique Medieval era ranged unit that replaces the Crossbowman. Its [ICON_Strength] Combat Strength grows as Ballistics and Advanced Ballistics are researched. +5 [ICON_Ranged] Ranged Strength when adjacent to at least one other Combat Mage (does not stack). Corps and armies heal every turn. An army can cast Annihilation Seed once; the whole army dies after casting.'
     ),
 
     ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_BALLISTICS_NAME', 'Ballistics Growth'),
@@ -43,6 +43,6 @@ VALUES
     ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_ADV_BALLISTICS_DESCRIPTION', 'Advanced Ballistics Growth'),
     ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_ADV_BALLISTICS_PREVIEW', '+{1_Amount} Advanced Ballistics Growth'),
 
-    ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_NAME', 'Legion-Class Spell'),
-    ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_DESCRIPTION', 'Legion-Class Spell'),
-    ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_PREVIEW', '+{1_Amount} Legion-Class Spell');
+    ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_NAME', 'Legion-Level Spell'),
+    ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_DESCRIPTION', 'Legion-Level Spell'),
+    ('en_US', 'LOC_ABILITY_TSOD_BATTLE_MAGE_CONCERT_PREVIEW', '+{1_Amount} Legion-Level Spell');

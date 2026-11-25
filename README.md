@@ -11,7 +11,7 @@
 
 ## Overview
 
-This mod adds the **Typhon Empire** civilization to Civilization VI, led by Emperor **Rosetta Augustus**. Inspired by the web novel *Sword of Dawnbreaker*, it is a conquest civilization whose Campuses and Holy Sites both serve the army: Mage Towers and Encampments are planned in pairs, Battle Mages grow stronger without being upgraded, and the late game turns Faith into Science and Diplomatic Favor. It suits players who like a strong land army with a technology engine behind it.
+This mod adds the **Typhon Empire** civilization to Civilization VI, led by Emperor **Rosetta Augustus**. Inspired by the web novel *Sword of Dawnbreaker*, it is a conquest civilization whose Campuses and Holy Sites both serve the army: Mage Towers and Encampments are planned in pairs, Combat Mages grow stronger without being upgraded, and the late game turns Faith into Science and Diplomatic Favor. It suits players who like a strong land army with a technology engine behind it.
 
 It is a companion to the **Cecil Empire** mod, the old rival from the same novel. The whole series is in the [Sword of Dawnbreaker series collection](https://steamcommunity.com/workshop/filedetails/?id=3830009835) on the Steam Workshop: subscribe to all of the mods with one click.
 
@@ -19,7 +19,7 @@ It is a companion to the **Cecil Empire** mod, the old rival from the same novel
 
 ## Civilization Features
 
-### Civilization Ability: *Empire of the Extraordinary*
+### Civilization Ability: *Empire of Transcendents*
 
 - Land military units trained in a city with a **Campus** (or Mage Tower) start with a **free promotion**.
 - **Campus** and **Holy Site** districts provide **+1 Great General point** per turn.
@@ -27,7 +27,7 @@ It is a companion to the **Cecil Empire** mod, the old rival from the same novel
 
 ---
 
-### Unique Unit: Battle Mage
+### Unique Unit: Combat Mage
 
 | Attribute | Value |
 |---|---|
@@ -37,11 +37,11 @@ It is a companion to the **Cecil Empire** mod, the old rival from the same novel
 | Upgrades | Never; it grows stronger by itself |
 | After Ballistics | +20 melee Combat Strength, +20 Ranged Strength when attacking |
 | After Advanced Ballistics | another +20 melee, another +25 Ranged Strength when attacking |
-| Adjacent to another Battle Mage | +5 Ranged Strength (does not stack) |
+| Adjacent to another Combat Mage | +5 Ranged Strength (does not stack) |
 | Corps and armies | Heal 10 health at the start of every turn (*Battlefield Regeneration*) |
-| Army only | Can cast **Annihilation Scar** once; the whole army dies after casting |
+| Army only | Can cast **Annihilation Seed** once; the whole army dies after casting |
 
-The Battle Mage keeps every promotion it earns, so a veteran never has to be replaced.
+The Combat Mage keeps every promotion it earns, so a veteran never has to be replaced.
 
 ---
 
@@ -59,7 +59,7 @@ Place it next to an Encampment from the start.
 
 ---
 
-### Unique Building: Burnstone Acidification Works
+### Unique Building: Pyrostone Acid Plant
 
 | Attribute | Value |
 |---|---|
@@ -70,14 +70,14 @@ Place it next to an Encampment from the start.
 
 ---
 
-### Weapon: Annihilation Scar
+### Weapon: Annihilation Seed
 
-Built on the game's native weapon of mass destruction system, but presented as a skill of the Battle Mage army. Only a Battle Mage in army formation shows the button, and each army is one cast. Blast radius 1; it damages units and buildings only, not population, improvements or roads, and leaves no fallout. Corps need the Nationalism civic and armies need the Mobilization civic, as in the base game.
+Built on the game's native weapon of mass destruction system, but presented as a skill of the Combat Mage army. Only a Combat Mage in army formation shows the button, and each army is one cast. Blast radius 1; it damages units and buildings only, not population, improvements or roads, and leaves no fallout. Corps need the Nationalism civic and armies need the Mobilization civic, as in the base game.
 
 
 ---
 
-### City Project: Desanctification
+### City Project: De-sanctification
 
 | Attribute | Value |
 |---|---|
@@ -88,13 +88,13 @@ Built on the game's native weapon of mass destruction system, but presented as a
 
 ---
 
-### World Congress Resolution: Theocratic Council
+### World Congress Resolution: Authority Council
 
 A new resolution, available from the Modern era, that targets one founded Religion.
 
 | Option | Effect |
 |---|---|
-| Desanctification | -10 Strength (Combat and Religious) for all units of the chosen Religion |
+| De-sanctification | -10 Strength (Combat and Religious) for all units of the chosen Religion |
 | Secular Oversight | All players may condemn units of the chosen Religion; each condemnation grants 25 Diplomatic Favor |
 
 It joins the resolution pool whenever the mod is enabled, with or without Typhon in the game.
@@ -117,7 +117,7 @@ It joins the resolution pool whenever the mod is enabled, with or without Typhon
 
 ### Optional Religion: War God Faith
 
-The Church of the God of War from *Sword of Dawnbreaker*, devoted to Kel, added as a religion. Its Civilopedia entry tells the story of the church.
+The War God Church from *Sword of Dawnbreaker*, devoted to Kehr, added as a religion. Its Civilopedia entry tells the story of the church.
 
 | Attribute | Value |
 |---|---|
@@ -135,8 +135,8 @@ A loyalty lens overlay with the Typhon emblem, 57 city names from the fan map of
 
 | Victory Type | Strategy |
 |---|---|
-| **Domination** | Pair Mage Towers with Encampments, grow Battle Mages through Ballistics, form armies and end fights with Annihilation Scar |
-| **Science** | Let Mage Tower adjacency and the Burnstone Acidification Works carry research; use Rosetta's Eurekas to catch up and Desanctification to turn Faith into Science |
+| **Domination** | Pair Mage Towers with Encampments, grow Combat Mages through Ballistics, form armies and end fights with Annihilation Seed |
+| **Science** | Let Mage Tower adjacency and the Pyrostone Acid Plant carry research; use Rosetta's Eurekas to catch up and De-sanctification to turn Faith into Science |
 
 **Early game tip:** Rosetta's catch-up is strongest against more advanced rivals, so pick fights you can win and take the Eurekas their units give you.
 
@@ -167,7 +167,7 @@ A loyalty lens overlay with the Typhon emblem, 57 city names from the fan map of
 ## Compatibility
 
 - **Cecil Empire:** with both mods enabled, Rosetta Augustus and Gawain Cecil each get a diplomatic attitude toward the other ("a rival is still a kindred spirit"). It only loads when the Cecil mod is detected.
-- **Unit Panel:** the mod replaces the Unit Panel script so that only Annihilation Scar is shown, and chains with other mods that also change it (for example the Klee mod) following the community convention. A UI mod that replaces the Unit Panel outright may add extra base-game nuclear buttons to the Battle Mage.
+- **Unit Panel:** the mod replaces the Unit Panel script so that only Annihilation Seed is shown, and chains with other mods that also change it (for example the Klee mod) following the community convention. A UI mod that replaces the Unit Panel outright may add extra base-game nuclear buttons to the Combat Mage.
 
 If you find a conflict, please open an issue with your mod list and the `Database.log` and `Lua.log` files.
 
