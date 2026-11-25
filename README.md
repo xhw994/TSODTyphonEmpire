@@ -1,6 +1,6 @@
 # Typhon Empire — Civilization VI Mod
 
-> A fan-made Civilization VI mod introducing the **Typhon Empire** from the Chinese web novel *Sword of Dawn (黎明之剑)*.
+> A fan-made Civilization VI mod introducing the **Typhon Empire** from the Chinese web novel *Sword of Dawnbreaker (黎明之剑)*.
 
 <!-- Badges -->
 [![Steam Workshop](https://img.shields.io/badge/Steam-Workshop-blue?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3829307748)
@@ -11,9 +11,9 @@
 
 ## Overview
 
-This mod adds the **Typhon Empire** civilization to Civilization VI, led by Emperor **Rosetta Augustus**. Inspired by the web novel *Sword of Dawn*, it is a conquest civilization whose Campuses and Holy Sites both serve the army: Mage Towers and Encampments are planned in pairs, Battle Mages grow stronger without being upgraded, and the late game turns Faith into Science and Diplomatic Favor. It suits players who like a strong land army with a technology engine behind it.
+This mod adds the **Typhon Empire** civilization to Civilization VI, led by Emperor **Rosetta Augustus**. Inspired by the web novel *Sword of Dawnbreaker*, it is a conquest civilization whose Campuses and Holy Sites both serve the army: Mage Towers and Encampments are planned in pairs, Battle Mages grow stronger without being upgraded, and the late game turns Faith into Science and Diplomatic Favor. It suits players who like a strong land army with a technology engine behind it.
 
-It is a companion to the **Cecil Empire** mod, the old rival from the same novel. The whole series is in the [Sword of Dawn series collection](https://steamcommunity.com/workshop/filedetails/?id=3830009835) on the Steam Workshop: subscribe to all of the mods with one click.
+It is a companion to the **Cecil Empire** mod, the old rival from the same novel. The whole series is in the [Sword of Dawnbreaker series collection](https://steamcommunity.com/workshop/filedetails/?id=3830009835) on the Steam Workshop: subscribe to all of the mods with one click.
 
 ---
 
@@ -117,7 +117,7 @@ It joins the resolution pool whenever the mod is enabled, with or without Typhon
 
 ### Optional Religion: War God Faith
 
-The Church of the God of War from *Sword of Dawn*, devoted to Kel, added as a religion. Its Civilopedia entry tells the story of the church.
+The Church of the God of War from *Sword of Dawnbreaker*, devoted to Kel, added as a religion. Its Civilopedia entry tells the story of the church.
 
 | Attribute | Value |
 |---|---|
@@ -177,7 +177,7 @@ If you find a conflict, please open an issue with your mod list and the `Databas
 
 | Contribution | Source |
 |---|---|
-| Source material & lore | Original novelist of *Sword of Dawn* (远瞳) |
+| Source material & lore | Original novelist of *Sword of Dawnbreaker* (远瞳) |
 | Base game assets | Firaxis Games / 2K; unit, district and building models reuse official assets, including the Ethiopia Pack |
 | Artwork | Emblem, portraits, backgrounds and moment illustrations from the novel author's Bilibili posts and official setting art; some icons generated with AI (Gemini), processed |
 | Thanks | Sun and Moon of Teyvat Pack (Klee) by Shimamura et al. |
@@ -189,7 +189,7 @@ If you find a conflict, please open an issue with your mod list and the `Databas
 
 ## License
 
-This mod is fan-made and non-commercial. All original game assets remain property of Firaxis Games / 2K. Lore and characters are inspired by *Sword of Dawn* — all credit to the original author.
+This mod is fan-made and non-commercial. All original game assets remain property of Firaxis Games / 2K. Lore and characters are inspired by *Sword of Dawnbreaker* — all credit to the original author.
 
 ---
 

@@ -1,6 +1,6 @@
 [h1]↑ Please give me a thumb up if you like this MOD. This means a lot![/h1]
-[b]This MOD adds the civilization Typhon Empire from the online novel "The Sword of Dawn", led by Emperor Rosetta Augustus.[/b]
-[url=https://steamcommunity.com/workshop/filedetails/?id=3830009835]The Sword of Dawn series collection: subscribe to all the MODs at once (Cecil Empire, Typhon Empire, Dream City)[/url]
+[b]This MOD adds the civilization Typhon Empire from the online novel "Sword of Dawnbreaker", led by Emperor Rosetta Augustus.[/b]
+[url=https://steamcommunity.com/workshop/filedetails/?id=3830009835]Sword of Dawnbreaker series collection: subscribe to all the MODs at once (Cecil Empire, Typhon Empire, Dream City)[/url]
 
 [hr][/hr]
 [code]
@@ -42,7 +42,7 @@ It joins the resolution pool whenever the MOD is enabled, whether or not Typhon 
 [hr][/hr]
 [code]
 [h1]Optional Religion: War God Faith[/h1]
-The Church of the God of War from The Sword of Dawn, devoted to Kel, added as a religion. Any civilization can found it.
+The Church of the God of War from Sword of Dawnbreaker, devoted to Kel, added as a religion. Any civilization can found it.
 [/code]
 
 [hr][/hr]
