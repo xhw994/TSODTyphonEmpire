@@ -21,7 +21,7 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
      'The symbol of the War God Popes is an iron scepter handed down from one Pope to the next. The god''s sacred fire burns iron-gray, and when the scepter strikes the ground it rings like a war hammer on a shield. In the divine realm described by the scripture, Kehr''s arena stands at the end of the Pathway of Cheering, where the god often enters in the form of an avatar to train the champions he favors.'),
 
     ('zh_Hans_CN', 'LOC_PEDIA_RELIGIONS_PAGE_RELIGION_TSOD_WAR_GOD_CHAPTER_HISTORY_PARA_4',
-     '战神陷入疯狂后，教会从最上层开始失控，教皇马尔姆·杜尼特本人成了污染的源头。在冬日猎神中，罗塞塔手执马尔姆留下的铁杖完成了最后的献祭，把战神的本体提前拉到人间。冬堡群山前，一个铁灰色的巨人一步步逼近要塞，最终在提丰与塞西尔的联手下陨落。'),
+     '战神陷入疯狂后，教会从最上层开始失控，教皇马尔姆·杜尼特本人成了污染的源头。在冬堡猎神中，罗塞塔手执马尔姆留下的铁杖完成了最后的献祭，把战神的本体提前拉到人间。冬堡群山前，一个铁灰色的巨人一步步逼近要塞，最终在提丰与塞西尔的联手下陨落。'),
     ('en_US',      'LOC_PEDIA_RELIGIONS_PAGE_RELIGION_TSOD_WAR_GOD_CHAPTER_HISTORY_PARA_4',
      'When the god descended into madness, the church came apart from the very top, and Pope Malm Dunite himself became the source of the corruption. During the God Hunt Campaign, Rosetta took up the iron scepter Malm had left behind to complete the final offering and brought the War God himself into the mortal world ahead of his time. Before the mountains of Winterhold an iron-gray giant marched step by step on the fortress, and Typhon and Cecil together finally brought him down.'),
 
