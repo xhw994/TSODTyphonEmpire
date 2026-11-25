@@ -5,7 +5,7 @@
     <Name>LOC_TSOD_TYPHON_EMPIRE_MOD_TITLE</Name>
     <Guid>1e55d0b1-f5d9-48d4-a9b4-32e488b7bf21</Guid>
     <ProjectGuid>b3d032d7-d210-46cf-b0c7-fee28a046eeb</ProjectGuid>
-    <ModVersion>1</ModVersion>
+    <ModVersion>2</ModVersion>
     <Teaser>LOC_TSOD_TYPHON_EMPIRE_MOD_TEASER</Teaser>
     <Description>LOC_TSOD_TYPHON_EMPIRE_MOD_DESCRIPTION</Description>
     <AffectsSavedGames>true</AffectsSavedGames>
