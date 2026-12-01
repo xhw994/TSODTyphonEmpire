@@ -1,3 +1,5 @@
+已迁到 tsod-civ6-series：https://github.com/xhw994/tsod-civ6-series
+
 # Typhon Empire — Civilization VI Mod
 
 > A fan-made Civilization VI mod introducing the **Typhon Empire** from the Chinese web novel *Sword of Dawnbreaker (黎明之剑)*.
